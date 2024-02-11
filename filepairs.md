@@ -8,11 +8,11 @@ This Dataset contains of a Folder in which pairs (filepairs) are stored:
 
 Example:
 * Folder "Dataset", content:
- * 1.txt
-* 1.wav
-* 2.txt
-* 2.wav
-* [...]
+    * 1.txt
+    * 1.wav
+    * 2.txt
+    * 2.wav
+    * [...]
 
 In that example, 1.txt contains the written text passage, 1.wav the correspoinding audio file, and so on.
 
