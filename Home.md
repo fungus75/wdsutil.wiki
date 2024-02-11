@@ -1,8 +1,8 @@
 Welcome to the wdsutil wiki!
 
-HowTo Use wdsutil:
+# HowTo Use wdsutil:
 
 
-Introduction to possbile input and output dataset types:
-ljspeech: [https://keithito.com/LJ-Speech-Dataset/](https://keithito.com/LJ-Speech-Dataset/)
-filepairs: 
+# Introduction to possbile input and output dataset types:
+* ljspeech: [https://keithito.com/LJ-Speech-Dataset/](https://keithito.com/LJ-Speech-Dataset/)
+* filepairs: 
