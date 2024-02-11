@@ -5,4 +5,4 @@ Welcome to the wdsutil wiki!
 
 # Introduction to possbile input and output dataset types:
 * ljspeech: [https://keithito.com/LJ-Speech-Dataset/](https://keithito.com/LJ-Speech-Dataset/)
-* filepairs: [filepairs]
+* filepairs: [filepairs](filepairs)
