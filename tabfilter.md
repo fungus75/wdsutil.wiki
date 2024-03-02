@@ -39,7 +39,8 @@ Example filter-config:
 			"gender":"male",
 			"age":"twenties"
 		}
-	}
+	},
+	"includeprotocol":"c:\\temp\\included.tsv"
 }
 ```
 
