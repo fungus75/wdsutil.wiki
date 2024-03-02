@@ -61,6 +61,7 @@ Description of the fields:
   * and: each of the filters must be mach to be included
   * or: at least one filster must macht to be included
   * if both and and or are given, all and must match and one of the or must match to be included.
+* includeprotocol: Protocolfile: for each included line, the full textline from tabfile will be copied
 
 Note: 
 * Converted Wave-Files will stay in folder. That is used to speed up following executions: each non-wave-file will only be converted once.
